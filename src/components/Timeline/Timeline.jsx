@@ -9,8 +9,8 @@ const timelineData = [
     highlight: true,
   },
   {
-    title: "AI Video Specialist (Freelance)",
-    role: "Self-employed — AI UGC, VSL, and direct-response video ads for ecommerce clients on Meta, TikTok & Shopee",
+    title: "Freelance AI Ads Creative Strategist / AI Video Creator",
+    role: "Self-employed — end-to-end AI content pipelines: UGC, video, and static ads for ecommerce clients on Meta, TikTok & Shopee, built on reusable prompt and script workflows with QA before every delivery",
     year: "Nov. 2025 - Present",
     highlight: true,
   },

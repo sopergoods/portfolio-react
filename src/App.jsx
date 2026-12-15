@@ -116,20 +116,21 @@ function App() {
 
           <div className="hero-details">
             <h1 className="hero-name">Vince</h1>
-            <h2 className="hero-title">AI Video Specialist / AI Creative Strategies — UGC, VSL &amp; Direct-Response Ads</h2>
+            <h2 className="hero-title">Content Engineer — AI Content Production &amp; Workflow Automation (UGC, Video &amp; Static Ads)</h2>
             <div className="hero-hobbies">
               <h3>Looking for:</h3>
               <div className="pill-container">
                 <span className="pill">AI UGC Ads</span>
-                <span className="pill">VSL</span>
+                <span className="pill">Video &amp; Static Ads</span>
+                <span className="pill">Content Workflows</span>
                 <span className="pill">Freelance & Retainer</span>
                 <span className="pill">Immediately Available</span>
               </div>
             </div>
             <div className="hero-stats">
-              <div className="stat"><strong>2 yrs</strong><span>AI video ads</span></div>
+              <div className="stat"><strong>2 yrs</strong><span>AI content &amp; ads</span></div>
               <div className="stat"><strong>3–4</strong><span>creatives / day</span></div>
-              <div className="stat"><strong>~3 hrs</strong><span>brief to delivery (varies)</span></div>
+              <div className="stat"><strong>~2 hrs</strong><span>fastest brief to delivery</span></div>
             </div>
           </div>
         </div>
@@ -157,10 +158,10 @@ function App() {
             </h2>
             <div className="about-text">
               <p>
-                AI Video Specialist with 2 years of experience producing AI-generated UGC, VSL, and direct-response video ads for ecommerce brands on Meta, TikTok, and Shopee. I take a client brief and turn it into finished, ready-to-run creatives using AI video generation, avatars, and AI voice-over, then assemble everything in CapCut.
+                Content Engineer who builds content systems, not just content. I have 2 years of experience producing AI-generated UGC and direct-response video ads, plus static ads, for ecommerce brands on Meta, TikTok, and Shopee. I take a client brief through scripting, storyboarding, AI video and image generation, avatars, and AI voice-over, then assemble and quality-check everything in CapCut before delivery. With a Computer Science background (Node.js, React, PHP, MySQL), I turn prompts and scripts into reusable workflows that keep output consistent at volume.
               </p>
               <p>
-                I deliver 3–4 finished creatives a day, with a fastest turnaround of about 3 hours from brief to final ad. A recent Shopee skincare campaign delivered a 4% sales increase. Based in the Philippines, remote-first, immediately available, and flexible on timezone for clients in the UK, EU, Australia, and Asia.
+                I deliver 3–4 finished creatives a day, with a fastest turnaround of about 2 hours from brief to final ad. A recent Shopee skincare campaign delivered a 4% sales increase. Based in the Philippines, remote-first, immediately available, and flexible on timezone for clients in the UK, EU, Australia, and Asia.
               </p>
             </div>
           </div>
@@ -195,7 +196,7 @@ function App() {
             <FaEnvelope className="section-icon" /> Get in Touch
           </h2>
           <p style={{ color: 'var(--text-muted)', lineHeight: '1.8', marginBottom: '1.5rem' }}>
-            Immediately available for freelance and retainer work as an AI Video Specialist, producing UGC, VSL, and direct-response video ads for ecommerce brands on Meta, TikTok, and Shopee.
+            Immediately available for freelance and retainer work as a Content Engineer, building AI content workflows and producing UGC, video, and static ads for ecommerce brands on Meta, TikTok, and Shopee.
             Flexible on timezone. Feel free to reach out — I'd love to connect!
           </p>
           <div className="contact-cta-row">
