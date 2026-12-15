@@ -58,6 +58,16 @@ const categories = [
     videos: [
       { title: 'Pixar-Style #1', platform: 'Meta', driveId: '1gCaBiEyAEJOSkZ8IZ0VlRI_yZ0z9vqeq' },
       { title: 'Pixar-Style #2', platform: 'Meta', driveId: '1Mc8Q_IiKRbR__1hdqd0cfIQ1TT7ZCmrp' },
+      { title: 'Pixar-Style #3', platform: 'Meta', driveId: '1N0BDKn-QwU3mBKnxPctCpPdKqU8KsAQU' },
+    ],
+  },
+  {
+    id: 'ai-song-ads',
+    title: 'AI Song Ads',
+    desc: 'AI-generated songs paired with 3D animated visuals for catchy, shareable ads.',
+    moreUrl: MORE_ADS,
+    videos: [
+      { title: 'AI Song Ad #1', platform: 'AI Song · 3D', driveId: '1aEI0_e_RtQtfCcVfSK07PWeNjmQU7eIX' },
     ],
   },
   {
